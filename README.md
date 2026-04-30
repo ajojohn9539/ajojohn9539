@@ -1,1 +1,66 @@
-## Hi there, I'm Ajo John 👋I am a Senior Full-Stack Software Engineer with over 6 years of experience specializing in building scalable, high-performance web applications. I thrive at the intersection of media, performance, and modern architecture, with a proven track record of leading large-scale refactors and optimizing system interoperability.  🔭 What I’m currently working onDeveloping sophisticated full-stack web applications for global markets at RSGP Consulting.  Architecting high-performance solutions using Nuxt 3, Vue 3, and TypeScript (Strict Mode).  Optimizing system performance for media-heavy features and managing complex API integrations.  🌱 What I’m currently learningAdvancing my expertise in AI-enhanced workflows using tools like Claude and Copilot to accelerate delivery.  Deepening my foundation in Kubernetes and distributed systems.  Exploring advanced Nuxt 3 SSR/SSG patterns and Nitro.  ⚡ Technical ExpertiseFrontend: Vue 3 (Composition API), Nuxt 3, TypeScript, React, React Native, Pinia, Redux.  Backend: Laravel, PHP, Codeigniter, Python, REST API Architecture, OAuth 2.0/JWT.  Infrastructure & DevOps: Docker, Git, CI/CD Workflows, GitHub Actions, Sentry, Vitest.  Data Management: MySQL Optimization, JSON-based Data Flows.  📈 Professional Highlights95% Success Rate in seamless API integrations for global impact projects.  30% Reduction in bug turnaround times by implementing rigorous automated testing and CI/CD workflows.  2M+ Potential Interactions: Led development for applications ensuring high performance for massive user bases.  Multilingual Support: Managed multi-market localization (i18n) for global applications.  📫 How to reach me:Email: ajojohn9539@gmail.com  LinkedIn: linkedin.com/in/ajo-john-7137ab141/  Location: Based in Kollam, Kerala / Trivandrum, India  😄 LanguagesEnglish: Proficient  Malayalam: Native  Hindi: Intermediate  
+# 👋 Hi, I'm Ajo John
+
+### 🚀 Senior Software Engineer | Full-Stack Developer
+
+Senior Full-Stack Developer with **6+ years of experience** in building high-performance web applications and Progressive Web Applications (PWAs). I specialize in both frontend and backend development, delivering scalable and efficient solutions.
+
+---
+
+## 💼 About Me
+
+- 🔧 Strong expertise in **full-stack development**
+- ⚡ Passionate about building **high-performance and scalable systems**
+- 🧠 Problem solver with focus on **clean architecture & best practices**
+- 📈 Reduced bug turnaround time by **30%**
+- 🔗 Achieved **95% success rate in API integrations**
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React.js / Next.js
+- JavaScript (ES6+), TypeScript
+- HTML5, CSS3, Tailwind CSS
+
+### Backend
+- PHP (Laravel)
+- Node.js
+- RESTful APIs
+
+### Database
+- MySQL
+- PostgreSQL
+
+### DevOps & Tools
+- Git & GitHub
+- Docker
+- CI/CD Pipelines
+
+---
+
+## 📊 Key Achievements
+
+- 🚀 Improved system performance and responsiveness across multiple projects
+- 🐞 Reduced production bugs and faster issue resolution cycles
+- 🔄 Designed and integrated robust APIs with high reliability
+- 📱 Built and optimized Progressive Web Applications (PWAs)
+
+---
+
+
+## 🌍 Connect with Me
+
+- 💼 LinkedIn: *(Add your link)*
+- 📧 Email: *(Add your email)*
+- 🌐 Portfolio: *(If available)*
+
+---
+
+## ⚡ Fun Fact
+
+I enjoy solving complex problems and turning ideas into scalable digital solutions.
+
+---
+
+⭐️ *Feel free to explore my repositories and connect!*
